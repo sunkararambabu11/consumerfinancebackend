@@ -1,0 +1,8 @@
+package com.cfs.credit.dto.response;
+
+public class Snippet {
+	public static void main(String[] args) {
+		response
+	}
+}
+

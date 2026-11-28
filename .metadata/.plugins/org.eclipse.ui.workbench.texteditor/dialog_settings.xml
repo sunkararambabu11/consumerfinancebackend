@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="java.lang.Class">
+		<list key="findhistory">
+			<item value="authorizeHttpRequests"/>
+			<item value="assessment-queue"/>
+			<item value="response"/>
+		</list>
+	</section>
+</section>
